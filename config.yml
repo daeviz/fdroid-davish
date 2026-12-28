@@ -1,0 +1,12 @@
+# fdroidserver's settings. No secret here: the index key and its password
+# come from this repo's Actions secrets (see README.md).
+repo_url: https://daeviz.github.io/fdroid-davish/repo
+repo_name: Davish
+repo_icon: icon.png
+repo_description: The official Davish app for Android, the same signed APKs as its GitHub releases.
+archive_older: 0
+repo_keyalias: fdroid-davish
+keystore: keystore.p12
+keystorepass: {env: FDROID_KEYSTORE_PASSWORD}
+keypass: {env: FDROID_KEYSTORE_PASSWORD}
+keydname: CN=Davish F-Droid repo

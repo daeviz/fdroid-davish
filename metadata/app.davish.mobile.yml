@@ -1,0 +1,14 @@
+Categories:
+  - System
+  - Internet
+License: GPL-3.0-only
+AuthorName: Dang Tran
+WebSite: https://davish.app/
+SourceCode: https://github.com/2hjaito/davish
+IssueTracker: https://github.com/2hjaito/davish/issues
+Changelog: https://davish.app/changelog/
+
+Name: Davish
+
+# The project's Android key: an APK signed with any other is refused.
+AllowedAPKSigningKeys: 9fe61a364198d7d2fe7898475c25462d33450f3019b7c725e55cfca2a6d363b3
