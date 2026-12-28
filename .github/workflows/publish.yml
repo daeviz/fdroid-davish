@@ -1,13 +1,17 @@
 name: publish
 
 # Publishes the F-Droid repo to GitHub Pages: the signed APKs of Davish's
-# newest releases and an index signed with this repo's own key. It looks for
-# a new release every three hours and stops early when there is none.
+# newest releases and an index signed with this repo's own key. Davish's
+# release workflow asks for it (repository_dispatch "release"); once a day it
+# also looks by itself, in case that request was missed, and stops early when
+# there is nothing new.
 on:
   push:
     branches: [main]
+  repository_dispatch:
+    types: [release]
   schedule:
-    - cron: "17 */3 * * *"
+    - cron: "17 3 * * *"
   workflow_dispatch:
 
 permissions:

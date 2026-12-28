@@ -20,7 +20,7 @@ This is the project's own repository, not f-droid.org: the APKs are built by Dav
 
 ## How it works
 
-`.github/workflows/publish.yml` looks for a new release every three hours. It downloads the APKs of the three newest releases that have one, refuses any not signed with Davish's Android key (`AllowedAPKSigningKeys` in `metadata/app.davish.mobile.yml`), signs the index and publishes it to GitHub Pages. To publish at once, run the workflow by hand.
+Davish's release workflow starts `.github/workflows/publish.yml` after each release, and it also looks for a missed one once a day. It downloads the APKs of the three newest releases that have one, refuses any not signed with Davish's Android key (`AllowedAPKSigningKeys` in `metadata/app.davish.mobile.yml`), signs the index and publishes it to GitHub Pages. To publish at once, run the workflow by hand.
 
 The index has its own key, separate from the APKs' key, in two Actions secrets:
 
